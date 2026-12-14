@@ -12,7 +12,7 @@ let employee={name: "Varna", company: "Accenture", role:"Automation tester", exp
 console.log(employee.name);
 console.log(employee["company"]);
 employee.role="QA Engineer";
-employee.location="Chennai";
+employee.location="Chennai"; 
 console.log(employee);
 
 
